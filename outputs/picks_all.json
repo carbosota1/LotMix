@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-11-28T18:21:39.090657-04:00",
-  "event_key": "2026-11-28|La Suerte|Quiniela La Suerte 6PM",
+  "generated_at": "2026-11-28T19:21:50.918294-04:00",
+  "event_key": "2026-11-28|La Primera|Quiniela La Primera Noche",
   "items": [
     {
-      "generated_at": "2026-11-28T18:21:38.123291-04:00",
-      "event_key": "2026-11-28|La Suerte|Quiniela La Suerte 6PM",
+      "generated_at": "2026-11-28T19:20:43.393490-04:00",
+      "event_key": "2026-11-28|La Primera|Quiniela La Primera Noche",
       "target": {
-        "time_rd": "2026-11-28 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche"
+        "time_rd": "2026-11-28 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-11-28 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche",
+        "time_rd": "2026-11-28 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM",
         "top12": [
-          "31",
+          "92",
+          "99",
+          "49",
+          "83",
+          "54",
+          "60",
+          "84",
+          "85",
+          "95",
+          "94",
           "18",
-          "37",
-          "57",
-          "06",
-          "98",
-          "00",
-          "25",
-          "72",
-          "91",
-          "53",
-          "13"
+          "06"
         ],
         "topq": [
-          "31",
-          "18",
-          "37"
+          "92",
+          "99",
+          "49"
         ],
         "pales": [
-          "18-31",
-          "31-37",
-          "31-57"
+          "92-99",
+          "49-92",
+          "83-92"
         ],
-        "fingerprint": "6c5abbb117f945ff",
+        "fingerprint": "8a7cecdc163737ef",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.028583285135874912,
-        "best_a11": 4,
+        "best_signal": 0.030069093886388332,
+        "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.028583285135874912,
-          "best_a11_hist": 4,
-          "today_observed_nums": 16,
-          "source_pairs_today": 7,
+          "best_signal_hist": 0.030069093886388332,
+          "best_a11_hist": 3,
+          "today_observed_nums": 21,
+          "source_pairs_today": 8,
           "source_rows_hist_used": 2400,
           "top12_overlap_prev": 2,
           "top_intraday": [
@@ -60,15 +60,88 @@
               2
             ],
             [
+              "86",
+              2
+            ],
+            [
               "16",
               1
             ],
             [
               "22",
               1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-11-28T19:21:46.074504-04:00",
+      "event_key": "2026-11-28|La Primera|Quiniela La Primera Noche",
+      "target": {
+        "time_rd": "2026-11-28 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche"
+      },
+      "best_play": {
+        "time_rd": "2026-11-28 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche",
+        "top12": [
+          "71",
+          "66",
+          "30",
+          "81",
+          "98",
+          "48",
+          "65",
+          "29",
+          "31",
+          "34",
+          "18",
+          "61"
+        ],
+        "topq": [
+          "71",
+          "66",
+          "30"
+        ],
+        "pales": [
+          "66-71",
+          "30-71",
+          "71-81"
+        ],
+        "fingerprint": "8c6e030b688ae49a",
+        "ok_alert": false,
+        "decision": "❌ NO JUGAR",
+        "best_signal": 0.03300119404095613,
+        "best_a11": 3,
+        "debug": {
+          "best_signal_hist": 0.03300119404095613,
+          "best_a11_hist": 3,
+          "today_observed_nums": 21,
+          "source_pairs_today": 8,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 1,
+          "top_intraday": [
+            [
+              "41",
+              2
             ],
             [
-              "59",
+              "78",
+              2
+            ],
+            [
+              "86",
+              2
+            ],
+            [
+              "16",
+              1
+            ],
+            [
+              "22",
               1
             ]
           ]
