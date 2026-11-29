@@ -1,52 +1,56 @@
 {
-  "generated_at": "2026-11-29T18:21:13.259329-04:00",
-  "event_key": "2026-11-29|La Nacional|Loteria Nacional- Noche",
+  "generated_at": "2026-11-29T19:21:56.761336-04:00",
+  "event_key": "2026-11-29|La Primera|Quiniela La Primera Noche",
   "target": {
-    "time_rd": "2026-11-29 19:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera Noche"
+    "time_rd": "2026-11-29 21:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM"
   },
   "best_play": {
-    "time_rd": "2026-11-29 19:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera Noche",
+    "time_rd": "2026-11-29 21:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM",
     "top12": [
-      "58",
-      "53",
-      "00",
-      "72",
-      "18",
-      "41",
-      "06",
-      "91",
-      "98",
-      "94",
-      "65",
-      "13"
+      "96",
+      "75",
+      "76",
+      "37",
+      "13",
+      "26",
+      "51",
+      "70",
+      "22",
+      "31",
+      "44",
+      "35"
     ],
     "topq": [
-      "58",
-      "53",
-      "00"
+      "96",
+      "75",
+      "76"
     ],
     "pales": [
-      "53-58",
-      "00-58",
-      "58-72"
+      "75-96",
+      "76-96",
+      "37-96"
     ],
-    "fingerprint": "84220c526f60df80",
+    "fingerprint": "b29a3cddeb052695",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.032191352668955876,
+    "best_signal": 0.04577194825207044,
     "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.032191352668955876,
+      "best_signal_hist": 0.04577194825207044,
       "best_a11_hist": 3,
-      "today_observed_nums": 19,
-      "source_pairs_today": 7,
+      "today_observed_nums": 21,
+      "source_pairs_today": 8,
       "source_rows_hist_used": 2400,
-      "top12_overlap_prev": 4,
+      "top12_overlap_prev": 1,
       "top_intraday": [
+        [
+          "30",
+          2
+        ],
         [
           "60",
           2
@@ -61,10 +65,6 @@
         ],
         [
           "94",
-          1
-        ],
-        [
-          "70",
           1
         ]
       ]
