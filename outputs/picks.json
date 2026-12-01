@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-01T10:34:48.734279-04:00",
-  "event_key": "2026-12-01|Anguilla|Anguila 10AM",
+  "generated_at": "2026-12-01T12:19:51.829194-04:00",
+  "event_key": "2026-12-01|La Primera|Quiniela La Primera",
   "target": {
-    "time_rd": "2026-12-01 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera"
+    "time_rd": "2026-12-01 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte"
   },
   "best_play": {
-    "time_rd": "2026-12-01 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera",
+    "time_rd": "2026-12-01 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte",
     "top12": [
-      "90",
-      "38",
-      "54",
-      "14",
-      "73",
-      "09",
-      "99",
-      "69",
-      "06",
-      "30",
-      "18",
-      "48"
+      "34",
+      "29",
+      "32",
+      "01",
+      "76",
+      "78",
+      "21",
+      "61",
+      "70",
+      "51",
+      "49",
+      "46"
     ],
     "topq": [
-      "90",
-      "38",
-      "54"
+      "34",
+      "29",
+      "32"
     ],
     "pales": [
-      "38-90",
-      "54-90",
-      "14-90"
+      "29-34",
+      "32-34",
+      "01-34"
     ],
-    "fingerprint": "fb16aaedad638d35",
+    "fingerprint": "d96a35332abf53bc",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.01425173565660551,
+    "best_signal": 0.013755046943001309,
     "best_a11": 2,
     "debug": {
-      "best_signal_hist": 0.01425173565660551,
+      "best_signal_hist": 0.013755046943001309,
       "best_a11_hist": 2,
-      "today_observed_nums": 3,
-      "source_pairs_today": 1,
-      "source_rows_hist_used": 540,
-      "top12_overlap_prev": 3,
+      "today_observed_nums": 6,
+      "source_pairs_today": 2,
+      "source_rows_hist_used": 1080,
+      "top12_overlap_prev": 0,
       "top_intraday": [
         [
           "47",
@@ -57,6 +57,14 @@
         ],
         [
           "22",
+          1
+        ],
+        [
+          "99",
+          1
+        ],
+        [
+          "52",
           1
         ]
       ]
