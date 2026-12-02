@@ -1,59 +1,132 @@
 {
-  "generated_at": "2026-12-02T13:20:16.373134-04:00",
-  "event_key": "2026-12-02|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-02T16:15:57.918460-04:00",
+  "event_key": "2026-12-02|La Nacional|Loteria Nacional- Gana Más",
   "items": [
     {
-      "generated_at": "2026-12-02T13:20:15.538113-04:00",
-      "event_key": "2026-12-02|Anguilla|Anguila 1PM",
+      "generated_at": "2026-12-02T16:15:18.622981-04:00",
+      "event_key": "2026-12-02|La Nacional|Loteria Nacional- Gana Más",
       "target": {
-        "time_rd": "2026-12-02 14:30",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Gana Más"
+        "time_rd": "2026-12-02 18:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 6PM"
       },
       "best_play": {
-        "time_rd": "2026-12-02 14:30",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Gana Más",
+        "time_rd": "2026-12-02 18:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 6PM",
         "top12": [
-          "40",
-          "63",
+          "57",
+          "62",
+          "80",
+          "51",
+          "48",
+          "36",
+          "27",
+          "02",
+          "69",
+          "66",
           "41",
-          "20",
-          "64",
-          "89",
-          "42",
-          "82",
-          "22",
-          "95",
-          "94",
-          "13"
+          "22"
         ],
         "topq": [
-          "40",
-          "63",
-          "41"
+          "57",
+          "62",
+          "80"
         ],
         "pales": [
-          "40-63",
-          "40-41",
-          "20-40"
+          "57-62",
+          "57-80",
+          "51-57"
         ],
-        "fingerprint": "107c6de98d8653f9",
+        "fingerprint": "8ffd9cdf0e7a6736",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.0006048018760947849,
-        "best_a11": 9,
+        "best_signal": 0.025181079579321565,
+        "best_a11": 4,
         "debug": {
-          "best_signal_hist": 0.0006048018760947849,
-          "best_a11_hist": 9,
-          "today_observed_nums": 12,
-          "source_pairs_today": 4,
-          "source_rows_hist_used": 1809,
-          "top12_overlap_prev": 0,
+          "best_signal_hist": 0.025181079579321565,
+          "best_a11_hist": 4,
+          "today_observed_nums": 14,
+          "source_pairs_today": 5,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 2,
           "top_intraday": [
             [
               "57",
+              2
+            ],
+            [
+              "90",
               1
+            ],
+            [
+              "63",
+              1
+            ],
+            [
+              "61",
+              1
+            ],
+            [
+              "40",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-02T16:15:52.929889-04:00",
+      "event_key": "2026-12-02|La Nacional|Loteria Nacional- Gana Más",
+      "target": {
+        "time_rd": "2026-12-02 18:00",
+        "lottery": "La Suerte",
+        "draw": "Quiniela La Suerte 6PM"
+      },
+      "best_play": {
+        "time_rd": "2026-12-02 18:00",
+        "lottery": "La Suerte",
+        "draw": "Quiniela La Suerte 6PM",
+        "top12": [
+          "26",
+          "56",
+          "13",
+          "93",
+          "31",
+          "44",
+          "35",
+          "00",
+          "53",
+          "70",
+          "22",
+          "69"
+        ],
+        "topq": [
+          "26",
+          "56",
+          "13"
+        ],
+        "pales": [
+          "26-56",
+          "13-26",
+          "26-93"
+        ],
+        "fingerprint": "148c8de10ca70038",
+        "ok_alert": false,
+        "decision": "❌ NO JUGAR",
+        "best_signal": 0.03943336623163175,
+        "best_a11": 3,
+        "debug": {
+          "best_signal_hist": 0.03943336623163175,
+          "best_a11_hist": 3,
+          "today_observed_nums": 14,
+          "source_pairs_today": 5,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 2,
+          "top_intraday": [
+            [
+              "57",
+              2
             ],
             [
               "90",
