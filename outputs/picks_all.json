@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-02T12:19:41.103618-04:00",
-  "event_key": "2026-12-02|La Primera|Quiniela La Primera",
+  "generated_at": "2026-12-02T12:44:52.591609-04:00",
+  "event_key": "2026-12-02|La Suerte|Quiniela La Suerte",
   "items": [
     {
-      "generated_at": "2026-12-02T12:19:40.351466-04:00",
-      "event_key": "2026-12-02|La Primera|Quiniela La Primera",
+      "generated_at": "2026-12-02T12:44:50.455917-04:00",
+      "event_key": "2026-12-02|La Suerte|Quiniela La Suerte",
       "target": {
-        "time_rd": "2026-12-02 12:30",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte"
+        "time_rd": "2026-12-02 13:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 1PM"
       },
       "best_play": {
-        "time_rd": "2026-12-02 12:30",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte",
+        "time_rd": "2026-12-02 13:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 1PM",
         "top12": [
-          "34",
+          "67",
+          "74",
+          "61",
+          "85",
+          "06",
           "49",
-          "32",
-          "01",
-          "76",
-          "21",
-          "78",
-          "70",
-          "51",
-          "46",
-          "56",
-          "29"
+          "77",
+          "59",
+          "86",
+          "02",
+          "92",
+          "78"
         ],
         "topq": [
-          "34",
-          "49",
-          "32"
+          "67",
+          "74",
+          "61"
         ],
         "pales": [
-          "34-49",
-          "32-34",
-          "01-34"
+          "67-74",
+          "61-67",
+          "67-85"
         ],
-        "fingerprint": "dfa2aa1e14b82ee5",
+        "fingerprint": "1d3994d0fd8b32b3",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.013755046943001309,
-        "best_a11": 2,
+        "best_signal": 0.021115176906790874,
+        "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.013755046943001309,
-          "best_a11_hist": 2,
-          "today_observed_nums": 6,
-          "source_pairs_today": 2,
-          "source_rows_hist_used": 1080,
-          "top12_overlap_prev": 1,
+          "best_signal_hist": 0.021115176906790874,
+          "best_a11_hist": 3,
+          "today_observed_nums": 9,
+          "source_pairs_today": 3,
+          "source_rows_hist_used": 1620,
+          "top12_overlap_prev": 2,
           "top_intraday": [
             [
               "57",
