@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-04T13:19:52.247737-04:00",
-  "event_key": "2026-12-04|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-04T16:15:29.218381-04:00",
+  "event_key": "2026-12-04|La Nacional|Loteria Nacional- Gana Más",
   "target": {
-    "time_rd": "2026-12-04 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más"
+    "time_rd": "2026-12-04 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM"
   },
   "best_play": {
-    "time_rd": "2026-12-04 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más",
+    "time_rd": "2026-12-04 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM",
     "top12": [
-      "98",
-      "86",
-      "20",
-      "40",
-      "64",
-      "89",
-      "42",
-      "41",
-      "95",
-      "94",
+      "53",
+      "26",
+      "69",
+      "13",
+      "93",
+      "31",
+      "44",
+      "35",
+      "00",
       "22",
-      "13"
+      "56",
+      "70"
     ],
     "topq": [
-      "98",
-      "86",
-      "20"
+      "53",
+      "26",
+      "69"
     ],
     "pales": [
-      "86-98",
-      "20-98",
-      "40-98"
+      "26-53",
+      "53-69",
+      "13-53"
     ],
-    "fingerprint": "53688381503a8072",
+    "fingerprint": "19b2ead3a666c0c2",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.0021908346173048782,
-    "best_a11": 6,
+    "best_signal": 0.03943336623163175,
+    "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.0021908346173048782,
-      "best_a11_hist": 6,
-      "today_observed_nums": 11,
-      "source_pairs_today": 4,
-      "source_rows_hist_used": 1653,
+      "best_signal_hist": 0.03943336623163175,
+      "best_a11_hist": 3,
+      "today_observed_nums": 13,
+      "source_pairs_today": 5,
+      "source_rows_hist_used": 2400,
       "top12_overlap_prev": 1,
       "top_intraday": [
         [
@@ -53,7 +53,7 @@
         ],
         [
           "53",
-          1
+          2
         ],
         [
           "17",
