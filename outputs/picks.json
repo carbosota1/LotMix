@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-05T13:19:58.275449-04:00",
-  "event_key": "2026-12-05|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-05T18:22:18.834236-04:00",
+  "event_key": "2026-12-05|La Suerte|Quiniela La Suerte 6PM",
   "target": {
-    "time_rd": "2026-12-05 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más"
+    "time_rd": "2026-12-05 19:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera Noche"
   },
   "best_play": {
-    "time_rd": "2026-12-05 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más",
+    "time_rd": "2026-12-05 19:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera Noche",
     "top12": [
-      "25",
-      "32",
-      "64",
+      "59",
+      "06",
       "14",
+      "00",
+      "98",
       "86",
-      "20",
-      "40",
-      "89",
-      "95",
-      "41",
-      "22",
-      "13"
+      "35",
+      "53",
+      "78",
+      "18",
+      "13",
+      "91"
     ],
     "topq": [
-      "25",
-      "32",
-      "64"
+      "59",
+      "06",
+      "14"
     ],
     "pales": [
-      "25-32",
-      "25-64",
-      "14-25"
+      "06-59",
+      "14-59",
+      "00-59"
     ],
-    "fingerprint": "3807e8ce627562c4",
+    "fingerprint": "98b1430ffcf58df2",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.0021278290194268945,
-    "best_a11": 7,
+    "best_signal": 0.028583285135874912,
+    "best_a11": 2,
     "debug": {
-      "best_signal_hist": 0.0021278290194268945,
-      "best_a11_hist": 7,
-      "today_observed_nums": 12,
-      "source_pairs_today": 4,
-      "source_rows_hist_used": 1749,
-      "top12_overlap_prev": 1,
+      "best_signal_hist": 0.028583285135874912,
+      "best_a11_hist": 2,
+      "today_observed_nums": 20,
+      "source_pairs_today": 7,
+      "source_rows_hist_used": 2400,
+      "top12_overlap_prev": 3,
       "top_intraday": [
+        [
+          "64",
+          2
+        ],
         [
           "09",
           1
         ],
         [
           "44",
-          1
-        ],
-        [
-          "64",
           1
         ],
         [
