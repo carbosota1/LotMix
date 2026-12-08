@@ -1,55 +1,128 @@
 {
-  "generated_at": "2026-12-08T18:20:42.898041-04:00",
-  "event_key": "2026-12-08|La Suerte|Quiniela La Suerte 6PM",
+  "generated_at": "2026-12-08T19:24:12.513714-04:00",
+  "event_key": "2026-12-08|La Primera|Quiniela La Primera Noche",
   "items": [
     {
-      "generated_at": "2026-12-08T18:20:41.934275-04:00",
-      "event_key": "2026-12-08|La Suerte|Quiniela La Suerte 6PM",
+      "generated_at": "2026-12-08T19:23:24.246913-04:00",
+      "event_key": "2026-12-08|La Primera|Quiniela La Primera Noche",
       "target": {
-        "time_rd": "2026-12-08 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche"
+        "time_rd": "2026-12-08 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-12-08 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche",
+        "time_rd": "2026-12-08 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM",
         "top12": [
-          "29",
+          "38",
+          "83",
+          "92",
+          "60",
+          "46",
+          "09",
+          "84",
+          "85",
+          "34",
+          "94",
           "06",
-          "91",
-          "00",
-          "98",
-          "86",
-          "18",
-          "31",
-          "69",
-          "35",
-          "53",
-          "13"
+          "18"
         ],
         "topq": [
-          "29",
-          "06",
-          "91"
+          "38",
+          "83",
+          "92"
         ],
         "pales": [
-          "06-29",
-          "29-91",
-          "00-29"
+          "38-83",
+          "38-92",
+          "38-60"
         ],
-        "fingerprint": "e728011922c65d3d",
+        "fingerprint": "f3662f1cc0151e53",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.02699308855679686,
+        "best_signal": 0.02006942495671325,
         "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.02699308855679686,
+          "best_signal_hist": 0.02006942495671325,
           "best_a11_hist": 3,
-          "today_observed_nums": 19,
-          "source_pairs_today": 7,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
           "source_rows_hist_used": 2400,
-          "top12_overlap_prev": 5,
+          "top12_overlap_prev": 2,
+          "top_intraday": [
+            [
+              "42",
+              2
+            ],
+            [
+              "92",
+              2
+            ],
+            [
+              "24",
+              1
+            ],
+            [
+              "67",
+              1
+            ],
+            [
+              "91",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-08T19:24:11.570082-04:00",
+      "event_key": "2026-12-08|La Primera|Quiniela La Primera Noche",
+      "target": {
+        "time_rd": "2026-12-08 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche"
+      },
+      "best_play": {
+        "time_rd": "2026-12-08 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche",
+        "top12": [
+          "07",
+          "82",
+          "88",
+          "87",
+          "98",
+          "29",
+          "71",
+          "06",
+          "30",
+          "61",
+          "48",
+          "83"
+        ],
+        "topq": [
+          "07",
+          "82",
+          "88"
+        ],
+        "pales": [
+          "07-82",
+          "07-88",
+          "07-87"
+        ],
+        "fingerprint": "4071465b33476604",
+        "ok_alert": false,
+        "decision": "❌ NO JUGAR",
+        "best_signal": 0.026283460701416194,
+        "best_a11": 3,
+        "debug": {
+          "best_signal_hist": 0.026283460701416194,
+          "best_a11_hist": 3,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 2,
           "top_intraday": [
             [
               "42",
