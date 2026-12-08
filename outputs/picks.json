@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-08T12:44:46.773861-04:00",
-  "event_key": "2026-12-08|La Suerte|Quiniela La Suerte",
+  "generated_at": "2026-12-08T13:20:23.096472-04:00",
+  "event_key": "2026-12-08|Anguilla|Anguila 1PM",
   "target": {
-    "time_rd": "2026-12-08 13:00",
-    "lottery": "Anguilla",
-    "draw": "Anguila 1PM"
+    "time_rd": "2026-12-08 14:30",
+    "lottery": "La Nacional",
+    "draw": "Loteria Nacional- Gana Más"
   },
   "best_play": {
-    "time_rd": "2026-12-08 13:00",
-    "lottery": "Anguilla",
-    "draw": "Anguila 1PM",
+    "time_rd": "2026-12-08 14:30",
+    "lottery": "La Nacional",
+    "draw": "Loteria Nacional- Gana Más",
     "top12": [
-      "67",
-      "92",
-      "61",
-      "77",
-      "65",
-      "59",
-      "02",
-      "86",
-      "74",
-      "49",
-      "78",
-      "76"
+      "51",
+      "37",
+      "42",
+      "20",
+      "40",
+      "64",
+      "89",
+      "95",
+      "41",
+      "22",
+      "94",
+      "13"
     ],
     "topq": [
-      "67",
-      "92",
-      "61"
+      "51",
+      "37",
+      "42"
     ],
     "pales": [
-      "67-92",
-      "61-67",
-      "67-77"
+      "37-51",
+      "42-51",
+      "20-51"
     ],
-    "fingerprint": "31d004b5fbaaa7e1",
+    "fingerprint": "904b864b07517ef9",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.022036045823439442,
-    "best_a11": 3,
+    "best_signal": 0.0005254337859347892,
+    "best_a11": 7,
     "debug": {
-      "best_signal_hist": 0.022036045823439442,
-      "best_a11_hist": 3,
-      "today_observed_nums": 9,
-      "source_pairs_today": 3,
-      "source_rows_hist_used": 1620,
-      "top12_overlap_prev": 3,
+      "best_signal_hist": 0.0005254337859347892,
+      "best_a11_hist": 7,
+      "today_observed_nums": 12,
+      "source_pairs_today": 4,
+      "source_rows_hist_used": 1813,
+      "top12_overlap_prev": 0,
       "top_intraday": [
         [
           "24",
@@ -60,11 +60,11 @@
           1
         ],
         [
-          "03",
+          "51",
           1
         ],
         [
-          "10",
+          "07",
           1
         ]
       ]
