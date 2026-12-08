@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-08T12:19:40.936558-04:00",
-  "event_key": "2026-12-08|La Primera|Quiniela La Primera",
+  "generated_at": "2026-12-08T12:44:46.773861-04:00",
+  "event_key": "2026-12-08|La Suerte|Quiniela La Suerte",
   "target": {
-    "time_rd": "2026-12-08 12:30",
-    "lottery": "La Suerte",
-    "draw": "Quiniela La Suerte"
+    "time_rd": "2026-12-08 13:00",
+    "lottery": "Anguilla",
+    "draw": "Anguila 1PM"
   },
   "best_play": {
-    "time_rd": "2026-12-08 12:30",
-    "lottery": "La Suerte",
-    "draw": "Quiniela La Suerte",
+    "time_rd": "2026-12-08 13:00",
+    "lottery": "Anguilla",
+    "draw": "Anguila 1PM",
     "top12": [
-      "34",
-      "29",
-      "04",
-      "32",
-      "01",
-      "21",
-      "76",
+      "67",
+      "92",
+      "61",
+      "77",
+      "65",
+      "59",
+      "02",
+      "86",
+      "74",
       "49",
-      "51",
-      "70",
       "78",
-      "46"
+      "76"
     ],
     "topq": [
-      "34",
-      "29",
-      "04"
+      "67",
+      "92",
+      "61"
     ],
     "pales": [
-      "29-34",
-      "04-34",
-      "32-34"
+      "67-92",
+      "61-67",
+      "67-77"
     ],
-    "fingerprint": "072c0cd4f18903fe",
+    "fingerprint": "31d004b5fbaaa7e1",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.013755046943001309,
-    "best_a11": 2,
+    "best_signal": 0.022036045823439442,
+    "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.013755046943001309,
-      "best_a11_hist": 2,
-      "today_observed_nums": 6,
-      "source_pairs_today": 2,
-      "source_rows_hist_used": 1080,
-      "top12_overlap_prev": 0,
+      "best_signal_hist": 0.022036045823439442,
+      "best_a11_hist": 3,
+      "today_observed_nums": 9,
+      "source_pairs_today": 3,
+      "source_rows_hist_used": 1620,
+      "top12_overlap_prev": 3,
       "top_intraday": [
         [
           "24",
