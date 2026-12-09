@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-09T12:44:53.885849-04:00",
-  "event_key": "2026-12-09|La Suerte|Quiniela La Suerte",
+  "generated_at": "2026-12-09T13:20:27.948188-04:00",
+  "event_key": "2026-12-09|Anguilla|Anguila 1PM",
   "target": {
-    "time_rd": "2026-12-09 13:00",
-    "lottery": "Anguilla",
-    "draw": "Anguila 1PM"
+    "time_rd": "2026-12-09 14:30",
+    "lottery": "La Nacional",
+    "draw": "Loteria Nacional- Gana Más"
   },
   "best_play": {
-    "time_rd": "2026-12-09 13:00",
-    "lottery": "Anguilla",
-    "draw": "Anguila 1PM",
+    "time_rd": "2026-12-09 14:30",
+    "lottery": "La Nacional",
+    "draw": "Loteria Nacional- Gana Más",
     "top12": [
-      "67",
-      "61",
-      "77",
-      "65",
-      "59",
-      "92",
-      "02",
-      "86",
-      "74",
-      "49",
-      "78",
-      "76"
-    ],
-    "topq": [
-      "67",
-      "61",
+      "40",
+      "89",
+      "94",
+      "63",
+      "42",
+      "20",
+      "64",
+      "41",
+      "95",
+      "22",
+      "13",
       "77"
     ],
-    "pales": [
-      "61-67",
-      "67-77",
-      "65-67"
+    "topq": [
+      "40",
+      "89",
+      "94"
     ],
-    "fingerprint": "c577a4e7d0847307",
+    "pales": [
+      "40-89",
+      "40-94",
+      "40-63"
+    ],
+    "fingerprint": "296c691fdf47675e",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.022036045823439442,
-    "best_a11": 3,
+    "best_signal": 0.00040399172629606276,
+    "best_a11": 9,
     "debug": {
-      "best_signal_hist": 0.022036045823439442,
-      "best_a11_hist": 3,
-      "today_observed_nums": 9,
-      "source_pairs_today": 3,
-      "source_rows_hist_used": 1620,
-      "top12_overlap_prev": 3,
+      "best_signal_hist": 0.00040399172629606276,
+      "best_a11_hist": 9,
+      "today_observed_nums": 12,
+      "source_pairs_today": 4,
+      "source_rows_hist_used": 1780,
+      "top12_overlap_prev": 1,
       "top_intraday": [
         [
           "87",
@@ -60,11 +60,11 @@
           1
         ],
         [
-          "68",
+          "94",
           1
         ],
         [
-          "45",
+          "52",
           1
         ]
       ]
