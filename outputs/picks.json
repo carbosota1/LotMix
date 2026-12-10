@@ -1,54 +1,58 @@
 {
-  "generated_at": "2026-12-10T16:15:54.715217-04:00",
-  "event_key": "2026-12-10|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-10T18:21:05.218723-04:00",
+  "event_key": "2026-12-10|La Suerte|Quiniela La Suerte 6PM",
   "target": {
-    "time_rd": "2026-12-10 18:00",
-    "lottery": "La Suerte",
-    "draw": "Quiniela La Suerte 6PM"
+    "time_rd": "2026-12-10 19:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera Noche"
   },
   "best_play": {
-    "time_rd": "2026-12-10 18:00",
-    "lottery": "La Suerte",
-    "draw": "Quiniela La Suerte 6PM",
+    "time_rd": "2026-12-10 19:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera Noche",
     "top12": [
-      "58",
-      "26",
+      "06",
+      "00",
+      "98",
+      "29",
+      "86",
+      "18",
       "53",
-      "13",
-      "93",
       "31",
-      "30",
-      "44",
+      "69",
+      "91",
       "35",
-      "56",
-      "70",
-      "69"
+      "13"
     ],
     "topq": [
-      "58",
-      "26",
-      "53"
+      "06",
+      "00",
+      "98"
     ],
     "pales": [
-      "26-58",
-      "53-58",
-      "13-58"
+      "00-06",
+      "06-98",
+      "06-29"
     ],
-    "fingerprint": "4bc7afb175cc2d79",
+    "fingerprint": "e009ee0efedc6376",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.027006655019158856,
+    "best_signal": 0.02699308855679686,
     "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.027006655019158856,
+      "best_signal_hist": 0.02699308855679686,
       "best_a11_hist": 3,
-      "today_observed_nums": 14,
-      "source_pairs_today": 5,
+      "today_observed_nums": 19,
+      "source_pairs_today": 7,
       "source_rows_hist_used": 2400,
-      "top12_overlap_prev": 2,
+      "top12_overlap_prev": 5,
       "top_intraday": [
         [
           "82",
+          2
+        ],
+        [
+          "28",
           2
         ],
         [
@@ -61,10 +65,6 @@
         ],
         [
           "34",
-          1
-        ],
-        [
-          "20",
           1
         ]
       ]
