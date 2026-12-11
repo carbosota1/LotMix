@@ -1,52 +1,56 @@
 {
-  "generated_at": "2026-12-11T18:22:16.074485-04:00",
-  "event_key": "2026-12-11|La Suerte|Quiniela La Suerte 6PM",
+  "generated_at": "2026-12-11T19:22:08.190492-04:00",
+  "event_key": "2026-12-11|La Primera|Quiniela La Primera Noche",
   "target": {
-    "time_rd": "2026-12-11 19:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera Noche"
+    "time_rd": "2026-12-11 21:00",
+    "lottery": "La Nacional",
+    "draw": "Loteria Nacional- Noche"
   },
   "best_play": {
-    "time_rd": "2026-12-11 19:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera Noche",
+    "time_rd": "2026-12-11 21:00",
+    "lottery": "La Nacional",
+    "draw": "Loteria Nacional- Noche",
     "top12": [
       "29",
-      "91",
-      "00",
-      "59",
-      "06",
-      "69",
+      "71",
+      "30",
       "98",
-      "86",
-      "31",
-      "53",
-      "35",
-      "13"
+      "55",
+      "88",
+      "07",
+      "83",
+      "06",
+      "61",
+      "48",
+      "87"
     ],
     "topq": [
       "29",
-      "91",
-      "00"
+      "71",
+      "30"
     ],
     "pales": [
-      "29-91",
-      "00-29",
-      "29-59"
+      "29-71",
+      "29-30",
+      "29-98"
     ],
-    "fingerprint": "f778a7b71bd2704b",
+    "fingerprint": "b741969734d9f7c2",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.012668022517145652,
+    "best_signal": 0.027142809811711084,
     "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.012668022517145652,
+      "best_signal_hist": 0.027142809811711084,
       "best_a11_hist": 3,
-      "today_observed_nums": 20,
-      "source_pairs_today": 7,
+      "today_observed_nums": 22,
+      "source_pairs_today": 8,
       "source_rows_hist_used": 2400,
-      "top12_overlap_prev": 5,
+      "top12_overlap_prev": 3,
       "top_intraday": [
+        [
+          "93",
+          2
+        ],
         [
           "73",
           2
@@ -61,10 +65,6 @@
         ],
         [
           "71",
-          1
-        ],
-        [
-          "64",
           1
         ]
       ]
