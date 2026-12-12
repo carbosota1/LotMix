@@ -1,70 +1,62 @@
 {
-  "generated_at": "2026-12-11T19:22:08.190492-04:00",
-  "event_key": "2026-12-11|La Primera|Quiniela La Primera Noche",
+  "generated_at": "2026-12-12T10:34:44.526247-04:00",
+  "event_key": "2026-12-12|Anguilla|Anguila 10AM",
   "target": {
-    "time_rd": "2026-12-11 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche"
+    "time_rd": "2026-12-12 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera"
   },
   "best_play": {
-    "time_rd": "2026-12-11 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche",
+    "time_rd": "2026-12-12 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera",
     "top12": [
-      "29",
-      "71",
-      "30",
-      "98",
-      "55",
-      "88",
-      "07",
-      "83",
+      "38",
+      "90",
+      "54",
+      "99",
+      "73",
+      "14",
+      "09",
+      "69",
+      "18",
       "06",
-      "61",
-      "48",
-      "87"
+      "30",
+      "48"
     ],
     "topq": [
-      "29",
-      "71",
-      "30"
+      "38",
+      "90",
+      "54"
     ],
     "pales": [
-      "29-71",
-      "29-30",
-      "29-98"
+      "38-90",
+      "38-54",
+      "38-99"
     ],
-    "fingerprint": "b741969734d9f7c2",
+    "fingerprint": "6c2294d23cd4ebff",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.027142809811711084,
-    "best_a11": 3,
+    "best_signal": 0.018398818050788242,
+    "best_a11": 2,
     "debug": {
-      "best_signal_hist": 0.027142809811711084,
-      "best_a11_hist": 3,
-      "today_observed_nums": 22,
-      "source_pairs_today": 8,
-      "source_rows_hist_used": 2400,
+      "best_signal_hist": 0.018398818050788242,
+      "best_a11_hist": 2,
+      "today_observed_nums": 3,
+      "source_pairs_today": 1,
+      "source_rows_hist_used": 540,
       "top12_overlap_prev": 3,
       "top_intraday": [
         [
-          "93",
-          2
-        ],
-        [
-          "73",
-          2
-        ],
-        [
-          "18",
+          "01",
           1
         ],
         [
-          "29",
+          "52",
           1
         ],
         [
-          "71",
+          "06",
           1
         ]
       ]
