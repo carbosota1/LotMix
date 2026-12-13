@@ -1,54 +1,58 @@
 {
-  "generated_at": "2026-12-13T18:21:29.102028-04:00",
-  "event_key": "2026-12-13|La Nacional|Loteria Nacional- Noche",
+  "generated_at": "2026-12-13T19:22:18.971928-04:00",
+  "event_key": "2026-12-13|La Primera|Quiniela La Primera Noche",
   "target": {
-    "time_rd": "2026-12-13 19:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera Noche"
+    "time_rd": "2026-12-13 21:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM"
   },
   "best_play": {
-    "time_rd": "2026-12-13 19:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera Noche",
+    "time_rd": "2026-12-13 21:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM",
     "top12": [
-      "60",
-      "69",
-      "88",
-      "18",
-      "91",
-      "73",
-      "00",
-      "86",
-      "06",
-      "98",
-      "65",
-      "94"
+      "75",
+      "37",
+      "96",
+      "76",
+      "51",
+      "44",
+      "95",
+      "31",
+      "56",
+      "35",
+      "26",
+      "70"
     ],
     "topq": [
-      "60",
-      "69",
-      "88"
+      "75",
+      "37",
+      "96"
     ],
     "pales": [
-      "60-69",
-      "60-88",
-      "18-60"
+      "37-75",
+      "75-96",
+      "75-76"
     ],
-    "fingerprint": "8abde04defe887ab",
+    "fingerprint": "cd9b75ac421efac4",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.024807203937147353,
+    "best_signal": 0.031098660733284808,
     "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.024807203937147353,
+      "best_signal_hist": 0.031098660733284808,
       "best_a11_hist": 3,
-      "today_observed_nums": 20,
-      "source_pairs_today": 7,
+      "today_observed_nums": 22,
+      "source_pairs_today": 8,
       "source_rows_hist_used": 2400,
-      "top12_overlap_prev": 3,
+      "top12_overlap_prev": 0,
       "top_intraday": [
         [
           "90",
+          2
+        ],
+        [
+          "51",
           2
         ],
         [
@@ -61,10 +65,6 @@
         ],
         [
           "05",
-          1
-        ],
-        [
-          "36",
           1
         ]
       ]
