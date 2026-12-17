@@ -1,53 +1,126 @@
 {
-  "generated_at": "2026-12-17T18:54:27.107972-04:00",
-  "event_key": "2026-12-17|La Suerte|Quiniela La Suerte 6PM",
+  "generated_at": "2026-12-17T19:22:01.714784-04:00",
+  "event_key": "2026-12-17|La Primera|Quiniela La Primera Noche",
   "items": [
     {
-      "generated_at": "2026-12-17T18:54:26.201154-04:00",
-      "event_key": "2026-12-17|La Suerte|Quiniela La Suerte 6PM",
+      "generated_at": "2026-12-17T19:20:59.386948-04:00",
+      "event_key": "2026-12-17|La Primera|Quiniela La Primera Noche",
       "target": {
-        "time_rd": "2026-12-17 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche"
+        "time_rd": "2026-12-17 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-12-17 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche",
+        "time_rd": "2026-12-17 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM",
         "top12": [
-          "97",
-          "53",
-          "31",
-          "36",
-          "91",
-          "51",
-          "14",
-          "69",
-          "86",
-          "00",
-          "18",
-          "13"
+          "38",
+          "46",
+          "06",
+          "94",
+          "99",
+          "87",
+          "04",
+          "60",
+          "09",
+          "52",
+          "66",
+          "34"
         ],
         "topq": [
-          "97",
-          "53",
-          "31"
+          "38",
+          "46",
+          "06"
         ],
         "pales": [
-          "53-97",
-          "31-97",
-          "36-97"
+          "38-46",
+          "06-38",
+          "38-94"
         ],
-        "fingerprint": "e50ab1949a9cf11e",
+        "fingerprint": "ad63e678e12e4ecc",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.016624139265885456,
+        "best_signal": 0.01507938917042836,
         "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.016624139265885456,
+          "best_signal_hist": 0.01507938917042836,
           "best_a11_hist": 3,
-          "today_observed_nums": 19,
-          "source_pairs_today": 7,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 0,
+          "top_intraday": [
+            [
+              "67",
+              2
+            ],
+            [
+              "53",
+              2
+            ],
+            [
+              "23",
+              1
+            ],
+            [
+              "46",
+              1
+            ],
+            [
+              "22",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-17T19:22:00.761677-04:00",
+      "event_key": "2026-12-17|La Primera|Quiniela La Primera Noche",
+      "target": {
+        "time_rd": "2026-12-17 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche"
+      },
+      "best_play": {
+        "time_rd": "2026-12-17 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche",
+        "top12": [
+          "88",
+          "30",
+          "06",
+          "29",
+          "98",
+          "48",
+          "55",
+          "71",
+          "82",
+          "69",
+          "61",
+          "87"
+        ],
+        "topq": [
+          "88",
+          "30",
+          "06"
+        ],
+        "pales": [
+          "30-88",
+          "06-88",
+          "29-88"
+        ],
+        "fingerprint": "0a7d05c2af8610fe",
+        "ok_alert": false,
+        "decision": "❌ NO JUGAR",
+        "best_signal": 0.0280308863389608,
+        "best_a11": 3,
+        "debug": {
+          "best_signal_hist": 0.0280308863389608,
+          "best_a11_hist": 3,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
           "source_rows_hist_used": 2400,
           "top12_overlap_prev": 2,
           "top_intraday": [
