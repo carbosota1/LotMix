@@ -1,55 +1,128 @@
 {
-  "generated_at": "2026-12-18T18:21:18.337119-04:00",
-  "event_key": "2026-12-18|La Suerte|Quiniela La Suerte 6PM",
+  "generated_at": "2026-12-18T19:22:03.184610-04:00",
+  "event_key": "2026-12-18|TEST|NO-UPDATE",
   "items": [
     {
-      "generated_at": "2026-12-18T18:21:17.473502-04:00",
-      "event_key": "2026-12-18|La Suerte|Quiniela La Suerte 6PM",
+      "generated_at": "2026-12-18T19:20:56.786924-04:00",
+      "event_key": "2026-12-18|TEST|NO-UPDATE",
       "target": {
-        "time_rd": "2026-12-18 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche"
+        "time_rd": "2026-12-18 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-12-18 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche",
+        "time_rd": "2026-12-18 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM",
         "top12": [
-          "97",
-          "36",
-          "91",
-          "14",
-          "51",
-          "69",
-          "86",
-          "53",
-          "31",
-          "00",
-          "35",
-          "13"
+          "87",
+          "60",
+          "46",
+          "09",
+          "79",
+          "04",
+          "38",
+          "71",
+          "52",
+          "66",
+          "94",
+          "34"
         ],
         "topq": [
-          "97",
-          "36",
-          "91"
+          "87",
+          "60",
+          "46"
         ],
         "pales": [
-          "36-97",
-          "91-97",
-          "14-97"
+          "60-87",
+          "46-87",
+          "09-87"
         ],
-        "fingerprint": "c9630930fc3681a6",
+        "fingerprint": "b4391a309e515fde",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.016624139265885456,
+        "best_signal": 0.011335816828092055,
         "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.016624139265885456,
+          "best_signal_hist": 0.011335816828092055,
           "best_a11_hist": 3,
-          "today_observed_nums": 19,
-          "source_pairs_today": 7,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
           "source_rows_hist_used": 2400,
-          "top12_overlap_prev": 5,
+          "top12_overlap_prev": 0,
+          "top_intraday": [
+            [
+              "42",
+              2
+            ],
+            [
+              "99",
+              2
+            ],
+            [
+              "23",
+              1
+            ],
+            [
+              "46",
+              1
+            ],
+            [
+              "22",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-18T19:22:00.849748-04:00",
+      "event_key": "2026-12-18|TEST|NO-UPDATE",
+      "target": {
+        "time_rd": "2026-12-18 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche"
+      },
+      "best_play": {
+        "time_rd": "2026-12-18 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche",
+        "top12": [
+          "30",
+          "29",
+          "98",
+          "48",
+          "55",
+          "88",
+          "61",
+          "82",
+          "69",
+          "87",
+          "71",
+          "34"
+        ],
+        "topq": [
+          "30",
+          "29",
+          "98"
+        ],
+        "pales": [
+          "29-30",
+          "30-98",
+          "30-48"
+        ],
+        "fingerprint": "d0e3fc83af3046c3",
+        "ok_alert": false,
+        "decision": "❌ NO JUGAR",
+        "best_signal": 0.028950063558371503,
+        "best_a11": 3,
+        "debug": {
+          "best_signal_hist": 0.028950063558371503,
+          "best_a11_hist": 3,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 3,
           "top_intraday": [
             [
               "42",
