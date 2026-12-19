@@ -1,56 +1,60 @@
 {
-  "generated_at": "2026-12-19T13:20:31.378201-04:00",
-  "event_key": "2026-12-19|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-19T16:16:31.806377-04:00",
+  "event_key": "2026-12-19|La Nacional|Loteria Nacional- Gana Más",
   "items": [
     {
-      "generated_at": "2026-12-19T13:20:30.429652-04:00",
-      "event_key": "2026-12-19|Anguilla|Anguila 1PM",
+      "generated_at": "2026-12-19T16:15:53.789889-04:00",
+      "event_key": "2026-12-19|La Nacional|Loteria Nacional- Gana Más",
       "target": {
-        "time_rd": "2026-12-19 14:30",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Gana Más"
+        "time_rd": "2026-12-19 18:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 6PM"
       },
       "best_play": {
-        "time_rd": "2026-12-19 14:30",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Gana Más",
+        "time_rd": "2026-12-19 18:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 6PM",
         "top12": [
-          "63",
-          "32",
-          "78",
-          "40",
-          "64",
-          "89",
-          "41",
-          "95",
-          "22",
-          "94",
-          "13",
-          "20"
+          "62",
+          "66",
+          "98",
+          "80",
+          "57",
+          "86",
+          "08",
+          "27",
+          "02",
+          "71",
+          "69",
+          "48"
         ],
         "topq": [
-          "63",
-          "32",
-          "78"
+          "62",
+          "66",
+          "98"
         ],
         "pales": [
-          "32-63",
-          "63-78",
-          "40-63"
+          "62-66",
+          "62-98",
+          "62-80"
         ],
-        "fingerprint": "252b770f1a70d73d",
+        "fingerprint": "7cda83d021daeeaa",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.0012151464000771152,
-        "best_a11": 7,
+        "best_signal": 0.036477431876253165,
+        "best_a11": 5,
         "debug": {
-          "best_signal_hist": 0.0012151464000771152,
-          "best_a11_hist": 7,
-          "today_observed_nums": 12,
-          "source_pairs_today": 4,
-          "source_rows_hist_used": 1848,
-          "top12_overlap_prev": 2,
+          "best_signal_hist": 0.036477431876253165,
+          "best_a11_hist": 5,
+          "today_observed_nums": 14,
+          "source_pairs_today": 5,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 0,
           "top_intraday": [
+            [
+              "93",
+              2
+            ],
             [
               "98",
               1
@@ -66,9 +70,78 @@
             [
               "32",
               1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-19T16:16:29.918405-04:00",
+      "event_key": "2026-12-19|La Nacional|Loteria Nacional- Gana Más",
+      "target": {
+        "time_rd": "2026-12-19 18:00",
+        "lottery": "La Suerte",
+        "draw": "Quiniela La Suerte 6PM"
+      },
+      "best_play": {
+        "time_rd": "2026-12-19 18:00",
+        "lottery": "La Suerte",
+        "draw": "Quiniela La Suerte 6PM",
+        "top12": [
+          "26",
+          "56",
+          "13",
+          "31",
+          "30",
+          "44",
+          "58",
+          "35",
+          "22",
+          "00",
+          "53",
+          "70"
+        ],
+        "topq": [
+          "26",
+          "56",
+          "13"
+        ],
+        "pales": [
+          "26-56",
+          "13-26",
+          "26-31"
+        ],
+        "fingerprint": "90c78155e077055f",
+        "ok_alert": false,
+        "decision": "❌ NO JUGAR",
+        "best_signal": 0.029082855767056923,
+        "best_a11": 3,
+        "debug": {
+          "best_signal_hist": 0.029082855767056923,
+          "best_a11_hist": 3,
+          "today_observed_nums": 14,
+          "source_pairs_today": 5,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 0,
+          "top_intraday": [
+            [
+              "93",
+              2
             ],
             [
-              "63",
+              "98",
+              1
+            ],
+            [
+              "73",
+              1
+            ],
+            [
+              "76",
+              1
+            ],
+            [
+              "32",
               1
             ]
           ]
