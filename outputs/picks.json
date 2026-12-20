@@ -1,70 +1,62 @@
 {
-  "generated_at": "2026-12-19T19:22:13.205029-04:00",
-  "event_key": "2026-12-19|La Primera|Quiniela La Primera Noche",
+  "generated_at": "2026-12-20T10:34:48.031868-04:00",
+  "event_key": "2026-12-20|Anguilla|Anguila 10AM",
   "target": {
-    "time_rd": "2026-12-19 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche"
+    "time_rd": "2026-12-20 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera"
   },
   "best_play": {
-    "time_rd": "2026-12-19 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche",
+    "time_rd": "2026-12-20 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera",
     "top12": [
+      "54",
+      "99",
+      "73",
+      "14",
+      "38",
+      "09",
+      "18",
+      "06",
+      "90",
       "30",
-      "29",
       "48",
-      "55",
-      "88",
-      "31",
-      "71",
-      "82",
-      "69",
-      "61",
-      "87",
-      "34"
+      "69"
     ],
     "topq": [
-      "30",
-      "29",
-      "48"
+      "54",
+      "99",
+      "73"
     ],
     "pales": [
-      "29-30",
-      "30-48",
-      "30-55"
+      "54-99",
+      "54-73",
+      "14-54"
     ],
-    "fingerprint": "413fe5decb23de05",
+    "fingerprint": "0fdb08a72a5e6762",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.0280308863389608,
-    "best_a11": 3,
+    "best_signal": 0.021576943870840488,
+    "best_a11": 2,
     "debug": {
-      "best_signal_hist": 0.0280308863389608,
-      "best_a11_hist": 3,
-      "today_observed_nums": 22,
-      "source_pairs_today": 8,
-      "source_rows_hist_used": 2400,
+      "best_signal_hist": 0.021576943870840488,
+      "best_a11_hist": 2,
+      "today_observed_nums": 3,
+      "source_pairs_today": 1,
+      "source_rows_hist_used": 540,
       "top12_overlap_prev": 3,
       "top_intraday": [
         [
-          "89",
-          2
-        ],
-        [
-          "93",
-          2
-        ],
-        [
-          "98",
+          "25",
           1
         ],
         [
-          "73",
+          "81",
           1
         ],
         [
-          "76",
+          "54",
           1
         ]
       ]
