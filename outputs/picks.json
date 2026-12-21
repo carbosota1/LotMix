@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-21T13:20:25.532639-04:00",
-  "event_key": "2026-12-21|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-21T16:55:20.960570-04:00",
+  "event_key": "2026-12-21|La Nacional|Loteria Nacional- Gana Más",
   "target": {
-    "time_rd": "2026-12-21 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más"
+    "time_rd": "2026-12-21 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM"
   },
   "best_play": {
-    "time_rd": "2026-12-21 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más",
+    "time_rd": "2026-12-21 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM",
     "top12": [
-      "48",
-      "32",
-      "88",
-      "42",
-      "40",
-      "64",
-      "89",
-      "41",
-      "95",
-      "22",
+      "26",
       "13",
-      "20"
+      "31",
+      "56",
+      "30",
+      "44",
+      "58",
+      "35",
+      "22",
+      "00",
+      "53",
+      "70"
     ],
     "topq": [
-      "48",
-      "32",
-      "88"
+      "26",
+      "13",
+      "31"
     ],
     "pales": [
-      "32-48",
-      "48-88",
-      "42-48"
+      "13-26",
+      "26-31",
+      "26-56"
     ],
-    "fingerprint": "5f5826187272914a",
+    "fingerprint": "04ef45d2bd7e1737",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.004824265326664288,
-    "best_a11": 8,
+    "best_signal": 0.029082855767056923,
+    "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.004824265326664288,
-      "best_a11_hist": 8,
-      "today_observed_nums": 11,
-      "source_pairs_today": 4,
-      "source_rows_hist_used": 1650,
-      "top12_overlap_prev": 1,
+      "best_signal_hist": 0.029082855767056923,
+      "best_a11_hist": 3,
+      "today_observed_nums": 13,
+      "source_pairs_today": 5,
+      "source_rows_hist_used": 2400,
+      "top12_overlap_prev": 0,
       "top_intraday": [
+        [
+          "76",
+          2
+        ],
         [
           "07",
           2
         ],
         [
           "88",
-          1
-        ],
-        [
-          "76",
           1
         ],
         [
