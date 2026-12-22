@@ -1,128 +1,55 @@
 {
-  "generated_at": "2026-12-22T16:16:54.661263-04:00",
-  "event_key": "2026-12-22|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-22T18:20:58.508130-04:00",
+  "event_key": "2026-12-22|TEST|NO-UPDATE",
   "items": [
     {
-      "generated_at": "2026-12-22T16:16:17.949228-04:00",
-      "event_key": "2026-12-22|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2026-12-22T18:20:57.023558-04:00",
+      "event_key": "2026-12-22|TEST|NO-UPDATE",
       "target": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "time_rd": "2026-12-22 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche"
       },
       "best_play": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "time_rd": "2026-12-22 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche",
         "top12": [
-          "62",
-          "61",
-          "57",
+          "91",
+          "67",
+          "97",
+          "36",
+          "51",
           "86",
-          "08",
-          "27",
-          "98",
-          "66",
-          "02",
-          "71",
-          "80",
-          "48"
-        ],
-        "topq": [
-          "62",
-          "61",
-          "57"
-        ],
-        "pales": [
-          "61-62",
-          "57-62",
-          "62-86"
-        ],
-        "fingerprint": "4e7160b91599d670",
-        "ok_alert": false,
-        "decision": "⚠️ JUGAR",
-        "best_signal": 0.03281098340995774,
-        "best_a11": 5,
-        "debug": {
-          "best_signal_hist": 0.03281098340995774,
-          "best_a11_hist": 5,
-          "today_observed_nums": 13,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 2400,
-          "top12_overlap_prev": 1,
-          "top_intraday": [
-            [
-              "99",
-              2
-            ],
-            [
-              "32",
-              2
-            ],
-            [
-              "10",
-              1
-            ],
-            [
-              "04",
-              1
-            ],
-            [
-              "37",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-22T16:16:53.786097-04:00",
-      "event_key": "2026-12-22|La Nacional|Loteria Nacional- Gana Más",
-      "target": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM"
-      },
-      "best_play": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM",
-        "top12": [
-          "56",
-          "26",
-          "13",
-          "31",
-          "30",
-          "44",
-          "58",
-          "35",
-          "22",
-          "53",
+          "20",
+          "69",
           "00",
-          "70"
-        ],
-        "topq": [
-          "56",
-          "26",
+          "35",
+          "53",
           "13"
         ],
-        "pales": [
-          "26-56",
-          "13-56",
-          "31-56"
+        "topq": [
+          "91",
+          "67",
+          "97"
         ],
-        "fingerprint": "187e388b20b62686",
+        "pales": [
+          "67-91",
+          "91-97",
+          "36-91"
+        ],
+        "fingerprint": "7e26681fc3d8f24b",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.029082855767056923,
+        "best_signal": 0.023459652622297482,
         "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.029082855767056923,
+          "best_signal_hist": 0.023459652622297482,
           "best_a11_hist": 3,
           "today_observed_nums": 13,
-          "source_pairs_today": 5,
+          "source_pairs_today": 7,
           "source_rows_hist_used": 2400,
-          "top12_overlap_prev": 0,
+          "top12_overlap_prev": 4,
           "top_intraday": [
             [
               "99",
