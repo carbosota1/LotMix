@@ -1,55 +1,128 @@
 {
-  "generated_at": "2026-12-22T18:20:58.508130-04:00",
-  "event_key": "2026-12-22|TEST|NO-UPDATE",
+  "generated_at": "2026-12-22T19:23:16.949015-04:00",
+  "event_key": "2026-12-22|La Primera|Quiniela La Primera Noche",
   "items": [
     {
-      "generated_at": "2026-12-22T18:20:57.023558-04:00",
-      "event_key": "2026-12-22|TEST|NO-UPDATE",
+      "generated_at": "2026-12-22T19:22:22.479377-04:00",
+      "event_key": "2026-12-22|La Primera|Quiniela La Primera Noche",
       "target": {
-        "time_rd": "2026-12-22 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche"
+        "time_rd": "2026-12-22 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-12-22 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche",
+        "time_rd": "2026-12-22 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM",
         "top12": [
-          "91",
-          "67",
-          "97",
-          "36",
-          "51",
-          "86",
-          "20",
-          "69",
-          "00",
-          "35",
-          "53",
-          "13"
+          "04",
+          "09",
+          "52",
+          "87",
+          "62",
+          "60",
+          "38",
+          "71",
+          "94",
+          "66",
+          "34",
+          "20"
         ],
         "topq": [
-          "91",
-          "67",
-          "97"
+          "04",
+          "09",
+          "52"
         ],
         "pales": [
-          "67-91",
-          "91-97",
-          "36-91"
+          "04-09",
+          "04-52",
+          "04-87"
         ],
-        "fingerprint": "7e26681fc3d8f24b",
+        "fingerprint": "a191e76fed7ef647",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.023459652622297482,
+        "best_signal": 0.013198339258836518,
         "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.023459652622297482,
+          "best_signal_hist": 0.013198339258836518,
           "best_a11_hist": 3,
-          "today_observed_nums": 13,
-          "source_pairs_today": 7,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
           "source_rows_hist_used": 2400,
-          "top12_overlap_prev": 4,
+          "top12_overlap_prev": 1,
+          "top_intraday": [
+            [
+              "99",
+              2
+            ],
+            [
+              "32",
+              2
+            ],
+            [
+              "10",
+              1
+            ],
+            [
+              "04",
+              1
+            ],
+            [
+              "37",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-22T19:23:15.704233-04:00",
+      "event_key": "2026-12-22|La Primera|Quiniela La Primera Noche",
+      "target": {
+        "time_rd": "2026-12-22 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche"
+      },
+      "best_play": {
+        "time_rd": "2026-12-22 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche",
+        "top12": [
+          "98",
+          "48",
+          "30",
+          "55",
+          "88",
+          "31",
+          "82",
+          "69",
+          "61",
+          "71",
+          "87",
+          "34"
+        ],
+        "topq": [
+          "98",
+          "48",
+          "30"
+        ],
+        "pales": [
+          "48-98",
+          "30-98",
+          "55-98"
+        ],
+        "fingerprint": "45e3938cbab7433c",
+        "ok_alert": false,
+        "decision": "❌ NO JUGAR",
+        "best_signal": 0.02990311758662601,
+        "best_a11": 3,
+        "debug": {
+          "best_signal_hist": 0.02990311758662601,
+          "best_a11_hist": 3,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 3,
           "top_intraday": [
             [
               "99",
