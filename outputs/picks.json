@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-27T13:19:48.704743-04:00",
-  "event_key": "2026-12-27|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-27T17:47:04.122052-04:00",
+  "event_key": "2026-12-27|La Nacional|Loteria Nacional- Gana Más",
   "target": {
-    "time_rd": "2026-12-27 14:30",
+    "time_rd": "2026-12-27 18:00",
     "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más"
+    "draw": "Loteria Nacional- Noche"
   },
   "best_play": {
-    "time_rd": "2026-12-27 14:30",
+    "time_rd": "2026-12-27 18:00",
     "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más",
+    "draw": "Loteria Nacional- Noche",
     "top12": [
+      "38",
       "32",
-      "95",
-      "40",
-      "64",
-      "89",
-      "41",
-      "42",
-      "14",
-      "22",
-      "94",
-      "20",
-      "13"
+      "11",
+      "84",
+      "49",
+      "37",
+      "63",
+      "80",
+      "90",
+      "61",
+      "07",
+      "87"
     ],
     "topq": [
+      "38",
       "32",
-      "95",
-      "40"
+      "11"
     ],
     "pales": [
-      "32-95",
-      "32-40",
-      "32-64"
+      "32-38",
+      "11-38",
+      "38-84"
     ],
-    "fingerprint": "5a10a6f9e41f5e48",
+    "fingerprint": "c75dd4c95c8ac909",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.0011061877948868085,
+    "best_signal": 0.0011556284116573425,
     "best_a11": 6,
     "debug": {
-      "best_signal_hist": 0.0011061877948868085,
+      "best_signal_hist": 0.0011556284116573425,
       "best_a11_hist": 6,
-      "today_observed_nums": 10,
-      "source_pairs_today": 4,
-      "source_rows_hist_used": 1502,
-      "top12_overlap_prev": 0,
+      "today_observed_nums": 11,
+      "source_pairs_today": 5,
+      "source_rows_hist_used": 2318,
+      "top12_overlap_prev": 3,
       "top_intraday": [
         [
           "01",
@@ -56,15 +56,15 @@
           2
         ],
         [
+          "39",
+          2
+        ],
+        [
+          "76",
+          2
+        ],
+        [
           "18",
-          1
-        ],
-        [
-          "95",
-          1
-        ],
-        [
-          "49",
           1
         ]
       ]
