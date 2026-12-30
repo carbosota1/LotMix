@@ -1,52 +1,56 @@
 {
-  "generated_at": "2026-12-30T13:20:39.388159-04:00",
-  "event_key": "2026-12-30|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-30T16:15:52.540871-04:00",
+  "event_key": "2026-12-30|La Nacional|Loteria Nacional- Gana Más",
   "target": {
-    "time_rd": "2026-12-30 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más"
+    "time_rd": "2026-12-30 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM"
   },
   "best_play": {
-    "time_rd": "2026-12-30 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más",
+    "time_rd": "2026-12-30 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM",
     "top12": [
-      "40",
-      "48",
-      "14",
-      "37",
-      "64",
-      "89",
-      "41",
-      "95",
+      "92",
+      "26",
+      "13",
+      "31",
+      "30",
+      "44",
+      "58",
+      "53",
       "22",
-      "94",
-      "20",
-      "13"
+      "35",
+      "70",
+      "56"
     ],
     "topq": [
-      "40",
-      "48",
-      "14"
+      "92",
+      "26",
+      "13"
     ],
     "pales": [
-      "40-48",
-      "14-40",
-      "37-40"
+      "26-92",
+      "13-92",
+      "31-92"
     ],
-    "fingerprint": "60573d0f12e469c4",
+    "fingerprint": "c9c7bbd4f5e1b567",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.001276230657667293,
-    "best_a11": 9,
+    "best_signal": 0.029082855767056923,
+    "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.001276230657667293,
-      "best_a11_hist": 9,
-      "today_observed_nums": 12,
-      "source_pairs_today": 4,
-      "source_rows_hist_used": 1853,
+      "best_signal_hist": 0.029082855767056923,
+      "best_a11_hist": 3,
+      "today_observed_nums": 14,
+      "source_pairs_today": 5,
+      "source_rows_hist_used": 2400,
       "top12_overlap_prev": 0,
       "top_intraday": [
+        [
+          "07",
+          2
+        ],
         [
           "50",
           1
@@ -61,10 +65,6 @@
         ],
         [
           "39",
-          1
-        ],
-        [
-          "48",
           1
         ]
       ]
