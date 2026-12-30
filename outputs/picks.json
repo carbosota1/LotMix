@@ -1,73 +1,52 @@
 {
-  "generated_at": "2026-12-29T19:21:34.637595-04:00",
-  "event_key": "2026-12-29|La Primera|Quiniela La Primera Noche",
+  "generated_at": "2026-12-30T10:34:37.781467-04:00",
+  "event_key": "2026-12-30|TEST|NO-UPDATE",
   "target": {
-    "time_rd": "2026-12-29 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche"
+    "time_rd": "2026-12-30 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera"
   },
   "best_play": {
-    "time_rd": "2026-12-29 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche",
+    "time_rd": "2026-12-30 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera",
     "top12": [
-      "69",
-      "30",
-      "00",
-      "48",
-      "61",
-      "55",
-      "88",
-      "31",
+      "54",
+      "99",
+      "14",
+      "01",
+      "06",
+      "18",
+      "62",
+      "90",
       "73",
-      "87",
-      "71",
-      "34"
+      "30",
+      "48",
+      "69"
     ],
     "topq": [
-      "69",
-      "30",
-      "00"
+      "54",
+      "99",
+      "14"
     ],
     "pales": [
-      "30-69",
-      "00-69",
-      "48-69"
+      "54-99",
+      "14-54",
+      "01-54"
     ],
-    "fingerprint": "e9f3b6eeadc82fa9",
+    "fingerprint": "4aed8eb0f056eda1",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.026283460701416194,
-    "best_a11": 3,
+    "best_signal": 0.021576943870840488,
+    "best_a11": 2,
     "debug": {
-      "best_signal_hist": 0.026283460701416194,
-      "best_a11_hist": 3,
-      "today_observed_nums": 22,
-      "source_pairs_today": 8,
-      "source_rows_hist_used": 2400,
-      "top12_overlap_prev": 3,
-      "top_intraday": [
-        [
-          "85",
-          2
-        ],
-        [
-          "61",
-          2
-        ],
-        [
-          "50",
-          1
-        ],
-        [
-          "57",
-          1
-        ],
-        [
-          "09",
-          1
-        ]
-      ]
+      "best_signal_hist": 0.021576943870840488,
+      "best_a11_hist": 2,
+      "today_observed_nums": 0,
+      "source_pairs_today": 1,
+      "source_rows_hist_used": 537,
+      "top12_overlap_prev": 4,
+      "top_intraday": []
     }
   }
 }
