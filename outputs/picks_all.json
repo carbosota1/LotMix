@@ -1,147 +1,66 @@
 {
-  "generated_at": "2026-12-30T19:22:47.109213-04:00",
-  "event_key": "2026-12-30|La Primera|Quiniela La Primera Noche",
+  "generated_at": "2026-12-31T10:34:17.492307-04:00",
+  "event_key": "2026-12-31|Anguilla|Anguila 10AM",
   "items": [
     {
-      "generated_at": "2026-12-30T19:21:26.545839-04:00",
-      "event_key": "2026-12-30|La Primera|Quiniela La Primera Noche",
+      "generated_at": "2026-12-31T10:34:16.213027-04:00",
+      "event_key": "2026-12-31|Anguilla|Anguila 10AM",
       "target": {
-        "time_rd": "2026-12-30 21:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 9PM"
+        "time_rd": "2026-12-31 12:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera"
       },
       "best_play": {
-        "time_rd": "2026-12-30 21:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 9PM",
+        "time_rd": "2026-12-31 12:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera",
         "top12": [
-          "38",
-          "87",
-          "60",
-          "04",
-          "72",
-          "25",
-          "52",
+          "54",
+          "99",
+          "06",
+          "14",
           "01",
-          "66",
-          "34",
-          "71",
-          "94"
-        ],
-        "topq": [
-          "38",
-          "87",
-          "60"
-        ],
-        "pales": [
-          "38-87",
-          "38-60",
-          "04-38"
-        ],
-        "fingerprint": "101beb7b1b3ee5d4",
-        "ok_alert": false,
-        "decision": "❌ NO JUGAR",
-        "best_signal": 0.031083030712047748,
-        "best_a11": 3,
-        "debug": {
-          "best_signal_hist": 0.031083030712047748,
-          "best_a11_hist": 3,
-          "today_observed_nums": 20,
-          "source_pairs_today": 8,
-          "source_rows_hist_used": 2400,
-          "top12_overlap_prev": 1,
-          "top_intraday": [
-            [
-              "39",
-              2
-            ],
-            [
-              "48",
-              2
-            ],
-            [
-              "93",
-              2
-            ],
-            [
-              "07",
-              2
-            ],
-            [
-              "50",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-30T19:22:27.951062-04:00",
-      "event_key": "2026-12-30|La Primera|Quiniela La Primera Noche",
-      "target": {
-        "time_rd": "2026-12-30 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-12-30 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "48",
-          "30",
-          "00",
-          "55",
-          "88",
-          "31",
+          "18",
+          "62",
+          "90",
           "73",
-          "69",
-          "61",
-          "71",
-          "87",
-          "34"
+          "30",
+          "48",
+          "69"
         ],
         "topq": [
-          "48",
-          "30",
-          "00"
+          "54",
+          "99",
+          "06"
         ],
         "pales": [
-          "30-48",
-          "00-48",
-          "48-55"
+          "54-99",
+          "06-54",
+          "14-54"
         ],
-        "fingerprint": "a15b591e1083a513",
+        "fingerprint": "3b19c5fac9cc758f",
         "ok_alert": false,
         "decision": "❌ NO JUGAR",
-        "best_signal": 0.025450801475638773,
-        "best_a11": 3,
+        "best_signal": 0.021576943870840488,
+        "best_a11": 2,
         "debug": {
-          "best_signal_hist": 0.025450801475638773,
-          "best_a11_hist": 3,
-          "today_observed_nums": 20,
-          "source_pairs_today": 8,
-          "source_rows_hist_used": 2400,
-          "top12_overlap_prev": 3,
+          "best_signal_hist": 0.021576943870840488,
+          "best_a11_hist": 2,
+          "today_observed_nums": 3,
+          "source_pairs_today": 1,
+          "source_rows_hist_used": 540,
+          "top12_overlap_prev": 4,
           "top_intraday": [
             [
-              "39",
-              2
+              "77",
+              1
             ],
             [
-              "48",
-              2
+              "24",
+              1
             ],
             [
-              "93",
-              2
-            ],
-            [
-              "07",
-              2
-            ],
-            [
-              "50",
+              "72",
               1
             ]
           ]
