@@ -1,51 +1,51 @@
 {
-  "generated_at": "2027-01-01T10:34:43.167254-04:00",
-  "event_key": "2027-01-01|Anguilla|Anguila 10AM",
+  "generated_at": "2027-01-01T12:20:23.344642-04:00",
+  "event_key": "2027-01-01|La Primera|Quiniela La Primera",
   "target": {
-    "time_rd": "2027-01-01 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera"
+    "time_rd": "2027-01-01 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte"
   },
   "best_play": {
-    "time_rd": "2027-01-01 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera",
+    "time_rd": "2027-01-01 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte",
     "top12": [
-      "54",
-      "99",
+      "61",
+      "34",
+      "81",
+      "78",
+      "36",
+      "76",
+      "70",
+      "02",
+      "66",
+      "56",
       "06",
-      "14",
-      "18",
-      "01",
-      "62",
-      "90",
-      "73",
-      "30",
-      "48",
-      "69"
+      "01"
     ],
     "topq": [
-      "54",
-      "99",
-      "06"
+      "61",
+      "34",
+      "81"
     ],
     "pales": [
-      "54-99",
-      "06-54",
-      "14-54"
+      "34-61",
+      "61-81",
+      "61-78"
     ],
-    "fingerprint": "72cf0b26e45ccf10",
+    "fingerprint": "23d4bdf98553ca7d",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.021576943870840488,
+    "best_signal": 0.014527443769027175,
     "best_a11": 2,
     "debug": {
-      "best_signal_hist": 0.021576943870840488,
+      "best_signal_hist": 0.014527443769027175,
       "best_a11_hist": 2,
-      "today_observed_nums": 3,
-      "source_pairs_today": 1,
-      "source_rows_hist_used": 540,
-      "top12_overlap_prev": 4,
+      "today_observed_nums": 6,
+      "source_pairs_today": 2,
+      "source_rows_hist_used": 1080,
+      "top12_overlap_prev": 2,
       "top_intraday": [
         [
           "31",
@@ -57,6 +57,14 @@
         ],
         [
           "25",
+          1
+        ],
+        [
+          "15",
+          1
+        ],
+        [
+          "33",
           1
         ]
       ]
