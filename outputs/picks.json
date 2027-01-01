@@ -1,52 +1,56 @@
 {
-  "generated_at": "2027-01-01T13:20:29.590937-04:00",
-  "event_key": "2027-01-01|TEST|NO-UPDATE",
+  "generated_at": "2027-01-01T16:16:05.765295-04:00",
+  "event_key": "2027-01-01|La Nacional|Loteria Nacional- Gana Más",
   "target": {
-    "time_rd": "2027-01-01 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más"
+    "time_rd": "2027-01-01 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM"
   },
   "best_play": {
-    "time_rd": "2027-01-01 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más",
+    "time_rd": "2027-01-01 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM",
     "top12": [
-      "39",
-      "99",
-      "53",
-      "62",
-      "42",
-      "57",
-      "12",
-      "65",
+      "31",
+      "44",
+      "13",
+      "92",
+      "30",
+      "19",
+      "58",
       "22",
-      "27",
-      "76",
-      "71"
+      "35",
+      "26",
+      "70",
+      "56"
     ],
     "topq": [
-      "39",
-      "99",
-      "53"
+      "31",
+      "44",
+      "13"
     ],
     "pales": [
-      "39-99",
-      "39-53",
-      "39-62"
+      "31-44",
+      "13-31",
+      "31-92"
     ],
-    "fingerprint": "21341b50cb3b281b",
+    "fingerprint": "6d2e7a06126f6ecb",
     "ok_alert": false,
     "decision": "❌ NO JUGAR",
-    "best_signal": 0.0298737644045781,
+    "best_signal": 0.029082855767056923,
     "best_a11": 3,
     "debug": {
-      "best_signal_hist": 0.0298737644045781,
+      "best_signal_hist": 0.029082855767056923,
       "best_a11_hist": 3,
-      "today_observed_nums": 6,
-      "source_pairs_today": 4,
-      "source_rows_hist_used": 2154,
+      "today_observed_nums": 14,
+      "source_pairs_today": 5,
+      "source_rows_hist_used": 2400,
       "top12_overlap_prev": 0,
       "top_intraday": [
+        [
+          "49",
+          2
+        ],
         [
           "31",
           1
@@ -60,11 +64,7 @@
           1
         ],
         [
-          "15",
-          1
-        ],
-        [
-          "33",
+          "61",
           1
         ]
       ]
